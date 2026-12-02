@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-11-26",
+  "expected_next_update": "2026-12-01",
   "frequency": "business_daily",
   "label": "Treasury General Account daily balance",
   "metric_id": "tga_daily",
-  "observation_date": "2026-11-25",
+  "observation_date": "2026-11-30",
   "observations": [
     {
       "date": "2025-01-07",
@@ -2375,26 +2375,36 @@
       "date": "2026-11-25",
       "source_field": "open_today_bal",
       "value": 923.563
+    },
+    {
+      "date": "2026-11-27",
+      "source_field": "open_today_bal",
+      "value": 965.602
+    },
+    {
+      "date": "2026-11-30",
+      "source_field": "open_today_bal",
+      "value": 1031.763
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-11-28T15:55:36.973091Z",
-    "last_success_at": "2026-11-28T15:55:36.973091Z",
-    "sample_size": 474,
+    "last_attempt_at": "2026-12-02T03:51:40.260063Z",
+    "last_success_at": "2026-12-02T03:51:40.260063Z",
+    "sample_size": 476,
     "status": "OK"
   },
   "released_at": null,
   "schema_version": "2.3.0",
   "source": {
     "name": "U.S. Treasury FiscalData API",
-    "retrieved_at": "2026-11-28T15:55:36.973091Z",
+    "retrieved_at": "2026-12-02T03:51:40.260063Z",
     "rights_note": "Cite FiscalData and preserve the dataset as-of date.",
     "source_id": "treasury_fiscaldata",
     "tier": "OFFICIAL",
     "url": "https://fiscaldata.treasury.gov/api-documentation/"
   },
   "unit": "USD bn",
-  "updated_at": "2026-11-28T15:55:36.973091Z"
+  "updated_at": "2026-12-02T03:51:40.260063Z"
 }
