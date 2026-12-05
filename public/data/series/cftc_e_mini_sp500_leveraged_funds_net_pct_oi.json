@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_PROXY",
-  "expected_next_update": "2026-12-04",
+  "expected_next_update": "2026-12-11",
   "frequency": "weekly",
   "label": "CFTC E-mini S&P 500 leveraged-funds net % OI",
   "metric_id": "cftc_e_mini_sp500_leveraged_funds_net_pct_oi",
-  "observation_date": "2026-11-24",
+  "observation_date": "2026-12-01",
   "observations": [
     {
       "cftc_commodity_code": "138 ",
@@ -4241,26 +4241,50 @@
       "source_report_id": "26112413874AF",
       "trader_category": "leveraged_funds",
       "value": -10.675205
+    },
+    {
+      "cftc_commodity_code": "138 ",
+      "cftc_market_code": "CME ",
+      "commodity_name": "S&P BROAD BASED STOCK INDICES",
+      "contract_code": "13874A",
+      "contract_name": "E-MINI S&P 500",
+      "contract_units": "($50 X S&P 500 INDEX)",
+      "date": "2026-12-01",
+      "leveraged_funds_pct_long": 8.7,
+      "leveraged_funds_pct_short": 20.6,
+      "leveraged_funds_spread": 54705,
+      "long_position": 181845,
+      "market_and_exchange_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+      "net_percent_open_interest_raw": -11.86463916181264,
+      "net_position": -248360,
+      "open_interest": 2093279,
+      "released_at": "2026-12-04T20:30:08.787000Z",
+      "report_type": "TFF_FUTURES_ONLY",
+      "row_id": "row-jreb-bgf6_ticj",
+      "short_position": 430205,
+      "source_report_id": "26120113874AF",
+      "trader_category": "leveraged_funds",
+      "value": -11.864639
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-12-04T15:36:04.682897Z",
-    "last_success_at": "2026-12-04T15:36:04.682897Z",
-    "sample_size": 177,
+    "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+    "last_success_at": "2026-12-05T03:43:21.447518Z",
+    "sample_size": 178,
     "status": "OK"
   },
-  "released_at": "2026-11-30T20:30:29.228000Z",
+  "released_at": "2026-12-04T20:30:08.787000Z",
   "schema_version": "2.3.0",
   "source": {
     "name": "CFTC Public Reporting Environment",
-    "retrieved_at": "2026-12-04T15:36:04.682897Z",
+    "retrieved_at": "2026-12-05T03:43:21.447518Z",
     "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
     "source_id": "cftc_pre",
     "tier": "OFFICIAL",
     "url": "https://publicreporting.cftc.gov/"
   },
   "unit": "percent_open_interest",
-  "updated_at": "2026-12-04T15:36:04.682897Z"
+  "updated_at": "2026-12-05T03:43:21.447518Z"
 }

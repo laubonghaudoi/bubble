@@ -312,18 +312,18 @@
     }
   ],
   "quality": {
-    "failure_reason": null,
-    "freshness": "FRESH",
-    "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+    "failure_reason": "SEC Form 4 collection incomplete: conflicting duplicate accession metadata; incomplete index days: 2026-11-06",
+    "freshness": "STALE",
+    "last_attempt_at": "2026-12-05T03:43:21.447518Z",
     "last_success_at": "2026-12-04T15:36:04.682897Z",
     "sample_size": 76,
-    "status": "OK"
+    "status": "STALE"
   },
   "released_at": "2026-12-04T02:58:18Z",
   "schema_version": "2.3.0",
   "source": {
     "name": "SEC EDGAR APIs and filing data",
-    "retrieved_at": "2026-12-04T15:36:04.682897Z",
+    "retrieved_at": "2026-12-05T03:43:21.447518Z",
     "rights_note": "Cite the filing and accession; do not republish long issuer-authored passages.",
     "source_id": "sec_edgar",
     "tier": "OFFICIAL",

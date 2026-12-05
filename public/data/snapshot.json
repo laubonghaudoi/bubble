@@ -46,7 +46,7 @@
       },
       "data_status": "CURRENT",
       "enabled": true,
-      "evaluated_at": "2026-12-04T15:36:04.682897Z",
+      "evaluated_at": "2026-12-05T03:43:21.447518Z",
       "formulas": {
         "extreme": {
           "candidate": false,
@@ -808,7 +808,7 @@
     ],
     "headline": "多個獨立 Liquidity Fuel evidence blocks 同時惡化。"
   },
-  "generated_at": "2026-12-04T15:36:04.682897Z",
+  "generated_at": "2026-12-05T03:43:21.447518Z",
   "manual_ready_count": 3,
   "market_date": "2026-12-03",
   "metrics": {
@@ -1168,7 +1168,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -1176,7 +1176,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -1186,7 +1186,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
         "last_success_at": "2026-12-04T15:36:04.682897Z",
         "sample_size": 576,
         "status": "OK"
@@ -1284,7 +1284,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -1302,7 +1302,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": 1.0
     },
     "cboe_skew_tail_risk_proxy": {
@@ -1376,13 +1376,13 @@
     "cftc_e_mini_sp500_asset_manager_net_pct_oi": {
       "availability": "ACTIVE_FREE",
       "changes": {
-        "eight_weeks": -5.586774,
-        "five_observations": -4.476808,
-        "four_weeks": -5.1234,
-        "one_observation": -0.58854,
-        "one_week": -0.58854,
-        "twelve_weeks": -3.543788,
-        "twenty_observations": -7.183064
+        "eight_weeks": -2.428046,
+        "five_observations": -2.725388,
+        "four_weeks": -2.251291,
+        "one_observation": 2.398012,
+        "one_week": 2.398012,
+        "twelve_weeks": 0.456331,
+        "twenty_observations": -3.947801
       },
       "context": {
         "confidence": "HIGH",
@@ -1391,27 +1391,27 @@
         "technical_flags": []
       },
       "details": {
-        "asset_manager_pct_long": 52.8,
-        "asset_manager_pct_short": 10.7,
-        "asset_manager_spread": 140791,
+        "asset_manager_pct_long": 55.0,
+        "asset_manager_pct_short": 10.5,
+        "asset_manager_spread": 137871,
         "cftc_commodity_code": "138 ",
         "cftc_market_code": "CME ",
         "commodity_name": "S&P BROAD BASED STOCK INDICES",
         "contract_code": "13874A",
         "contract_name": "E-MINI S&P 500",
         "contract_units": "($50 X S&P 500 INDEX)",
-        "long_position": 1150142,
+        "long_position": 1151873,
         "market_and_exchange_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
-        "net_position": 916550,
-        "open_interest": 2177354,
-        "released_at": "2026-11-30T20:30:29.228000Z",
+        "net_position": 931356,
+        "open_interest": 2093279,
+        "released_at": "2026-12-04T20:30:08.787000Z",
         "report_type": "TFF_FUTURES_ONLY",
-        "row_id": "row-5pzb.888e-tpsi",
-        "short_position": 233592,
-        "source_report_id": "26112413874AF",
+        "row_id": "row-jreb-bgf6_ticj",
+        "short_position": 220517,
+        "source_report_id": "26120113874AF",
         "trader_category": "asset_manager"
       },
-      "expected_next_update": "2026-12-04",
+      "expected_next_update": "2026-12-11",
       "frequency": "weekly",
       "interpretation": null,
       "label": "CFTC E-mini S&P 500 asset-manager net % OI",
@@ -1433,11 +1433,11 @@
         "why_it_matters": "It separates a disclosed institutional positioning category from leveraged-fund exposure."
       },
       "metric_id": "cftc_e_mini_sp500_asset_manager_net_pct_oi",
-      "observation_date": "2026-11-24",
+      "observation_date": "2026-12-01",
       "provenance": [
         {
           "name": "CFTC Public Reporting Environment",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
           "source_id": "cftc_pre",
           "tier": "OFFICIAL",
@@ -1447,17 +1447,13 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
-        "last_success_at": "2026-12-04T15:36:04.682897Z",
-        "sample_size": 177,
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
+        "sample_size": 178,
         "status": "OK"
       },
-      "released_at": "2026-11-30T20:30:29.228000Z",
+      "released_at": "2026-12-04T20:30:08.787000Z",
       "short_series": [
-        {
-          "date": "2026-06-30",
-          "value": 49.624104
-        },
         {
           "date": "2026-07-07",
           "value": 49.277735
@@ -1541,41 +1537,45 @@
         {
           "date": "2026-11-24",
           "value": 42.094671
+        },
+        {
+          "date": "2026-12-01",
+          "value": 44.492683
         }
       ],
       "source": {
         "name": "CFTC Public Reporting Environment",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
         "source_id": "cftc_pre",
         "tier": "OFFICIAL",
         "url": "https://publicreporting.cftc.gov/"
       },
       "statistics": {
-        "change_12_weeks": -3.543788,
-        "change_8_weeks": -5.586774,
-        "net_percent_open_interest": 42.09467087115829,
-        "net_position": 916550,
-        "open_interest": 2177354,
-        "sample_size": 177,
-        "z_score_3_year": -0.605862,
+        "change_12_weeks": 0.456331,
+        "change_8_weeks": -2.428046,
+        "net_percent_open_interest": 44.49268348844086,
+        "net_position": 931356,
+        "open_interest": 2093279,
+        "sample_size": 178,
+        "z_score_3_year": -0.053951,
         "z_score_3_year_sample_size": 156
       },
       "unavailability_reason": null,
       "unit": "percent_open_interest",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
-      "value": 42.094671
+      "updated_at": "2026-12-05T03:43:21.447518Z",
+      "value": 44.492683
     },
     "cftc_e_mini_sp500_leveraged_funds_net_pct_oi": {
       "availability": "ACTIVE_PROXY",
       "changes": {
-        "eight_weeks": 8.971648,
-        "five_observations": 8.505924,
-        "four_weeks": 9.808599,
-        "one_observation": 0.530456,
-        "one_week": 0.530456,
-        "twelve_weeks": 4.839077,
-        "twenty_observations": 7.697479
+        "eight_weeks": 9.617671,
+        "five_observations": 8.619165,
+        "four_weeks": 6.87747,
+        "one_observation": -1.189434,
+        "one_week": -1.189434,
+        "twelve_weeks": 4.599212,
+        "twenty_observations": 6.935361
       },
       "context": {
         "confidence": "HIGH",
@@ -1590,21 +1590,21 @@
         "contract_code": "13874A",
         "contract_name": "E-MINI S&P 500",
         "contract_units": "($50 X S&P 500 INDEX)",
-        "leveraged_funds_pct_long": 9.6,
-        "leveraged_funds_pct_short": 20.3,
-        "leveraged_funds_spread": 54093,
-        "long_position": 209829,
+        "leveraged_funds_pct_long": 8.7,
+        "leveraged_funds_pct_short": 20.6,
+        "leveraged_funds_spread": 54705,
+        "long_position": 181845,
         "market_and_exchange_name": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
-        "net_position": -232437,
-        "open_interest": 2177354,
-        "released_at": "2026-11-30T20:30:29.228000Z",
+        "net_position": -248360,
+        "open_interest": 2093279,
+        "released_at": "2026-12-04T20:30:08.787000Z",
         "report_type": "TFF_FUTURES_ONLY",
-        "row_id": "row-5pzb.888e-tpsi",
-        "short_position": 442266,
-        "source_report_id": "26112413874AF",
+        "row_id": "row-jreb-bgf6_ticj",
+        "short_position": 430205,
+        "source_report_id": "26120113874AF",
         "trader_category": "leveraged_funds"
       },
-      "expected_next_update": "2026-12-04",
+      "expected_next_update": "2026-12-11",
       "frequency": "weekly",
       "interpretation": null,
       "label": "CFTC E-mini S&P 500 leveraged-funds net % OI",
@@ -1626,11 +1626,11 @@
         "why_it_matters": "It is a transparent proxy for changes in leveraged-fund E-mini S&P 500 positioning."
       },
       "metric_id": "cftc_e_mini_sp500_leveraged_funds_net_pct_oi",
-      "observation_date": "2026-11-24",
+      "observation_date": "2026-12-01",
       "provenance": [
         {
           "name": "CFTC Public Reporting Environment",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
           "source_id": "cftc_pre",
           "tier": "OFFICIAL",
@@ -1640,17 +1640,13 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
-        "last_success_at": "2026-12-04T15:36:04.682897Z",
-        "sample_size": 177,
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
+        "sample_size": 178,
         "status": "OK"
       },
-      "released_at": "2026-11-30T20:30:29.228000Z",
+      "released_at": "2026-12-04T20:30:08.787000Z",
       "short_series": [
-        {
-          "date": "2026-06-30",
-          "value": -18.32427
-        },
         {
           "date": "2026-07-07",
           "value": -18.372684
@@ -1734,41 +1730,45 @@
         {
           "date": "2026-11-24",
           "value": -10.675205
+        },
+        {
+          "date": "2026-12-01",
+          "value": -11.864639
         }
       ],
       "source": {
         "name": "CFTC Public Reporting Environment",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
         "source_id": "cftc_pre",
         "tier": "OFFICIAL",
         "url": "https://publicreporting.cftc.gov/"
       },
       "statistics": {
-        "change_12_weeks": 4.839077,
-        "change_8_weeks": 8.971648,
-        "net_percent_open_interest": -10.67520485874139,
-        "net_position": -232437,
-        "open_interest": 2177354,
-        "sample_size": 177,
-        "z_score_3_year": 1.563539,
+        "change_12_weeks": 4.599212,
+        "change_8_weeks": 9.617671,
+        "net_percent_open_interest": -11.86463916181264,
+        "net_position": -248360,
+        "open_interest": 2093279,
+        "sample_size": 178,
+        "z_score_3_year": 1.237676,
         "z_score_3_year_sample_size": 156
       },
       "unavailability_reason": null,
       "unit": "percent_open_interest",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
-      "value": -10.675205
+      "updated_at": "2026-12-05T03:43:21.447518Z",
+      "value": -11.864639
     },
     "cftc_nasdaq100_consolidated_asset_manager_net_pct_oi": {
       "availability": "ACTIVE_FREE",
       "changes": {
-        "eight_weeks": 0.931077,
-        "five_observations": -1.686881,
-        "four_weeks": 2.301568,
-        "one_observation": -0.980346,
-        "one_week": -0.980346,
-        "twelve_weeks": 3.117028,
-        "twenty_observations": -0.478484
+        "eight_weeks": 0.224745,
+        "five_observations": 1.809495,
+        "four_weeks": 1.320598,
+        "one_observation": -0.492073,
+        "one_week": -0.492073,
+        "twelve_weeks": 0.986894,
+        "twenty_observations": 0.99695
       },
       "context": {
         "confidence": "HIGH",
@@ -1777,27 +1777,27 @@
         "technical_flags": []
       },
       "details": {
-        "asset_manager_pct_long": 35.5,
-        "asset_manager_pct_short": 9.7,
-        "asset_manager_spread": 6371,
+        "asset_manager_pct_long": 36.5,
+        "asset_manager_pct_short": 11.1,
+        "asset_manager_spread": 4511,
         "cftc_commodity_code": "209 ",
         "cftc_market_code": "CME ",
         "commodity_name": "NASDAQ  BROADBASED INDICES",
         "contract_code": "20974+",
         "contract_name": "NASDAQ-100 Consolidated",
         "contract_units": "(NASDAQ 100 INDEX X $20)",
-        "long_position": 120928,
+        "long_position": 121182,
         "market_and_exchange_name": "NASDAQ-100 Consolidated - CHICAGO MERCANTILE EXCHANGE",
-        "net_position": 88059,
-        "open_interest": 340451,
-        "released_at": "2026-11-30T20:30:29.228000Z",
+        "net_position": 84244,
+        "open_interest": 332018,
+        "released_at": "2026-12-04T20:30:08.787000Z",
         "report_type": "TFF_FUTURES_ONLY",
-        "row_id": "row-nhs9.b88k-hs4b",
-        "short_position": 32869,
-        "source_report_id": "26112420974+F",
+        "row_id": "row-xv8u-e8mx-j369",
+        "short_position": 36938,
+        "source_report_id": "26120120974+F",
         "trader_category": "asset_manager"
       },
-      "expected_next_update": "2026-12-04",
+      "expected_next_update": "2026-12-11",
       "frequency": "weekly",
       "interpretation": null,
       "label": "CFTC Nasdaq-100 consolidated asset-manager net % OI",
@@ -1819,11 +1819,11 @@
         "why_it_matters": "It separates Nasdaq-100 institutional-category positioning from S&P 500 exposure."
       },
       "metric_id": "cftc_nasdaq100_consolidated_asset_manager_net_pct_oi",
-      "observation_date": "2026-11-24",
+      "observation_date": "2026-12-01",
       "provenance": [
         {
           "name": "CFTC Public Reporting Environment",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
           "source_id": "cftc_pre",
           "tier": "OFFICIAL",
@@ -1833,17 +1833,13 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
-        "last_success_at": "2026-12-04T15:36:04.682897Z",
-        "sample_size": 177,
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
+        "sample_size": 178,
         "status": "OK"
       },
-      "released_at": "2026-11-30T20:30:29.228000Z",
+      "released_at": "2026-12-04T20:30:08.787000Z",
       "short_series": [
-        {
-          "date": "2026-06-30",
-          "value": 22.98961
-        },
         {
           "date": "2026-07-07",
           "value": 26.34388
@@ -1927,41 +1923,45 @@
         {
           "date": "2026-11-24",
           "value": 25.865396
+        },
+        {
+          "date": "2026-12-01",
+          "value": 25.373323
         }
       ],
       "source": {
         "name": "CFTC Public Reporting Environment",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
         "source_id": "cftc_pre",
         "tier": "OFFICIAL",
         "url": "https://publicreporting.cftc.gov/"
       },
       "statistics": {
-        "change_12_weeks": 3.117028,
-        "change_8_weeks": 0.931077,
-        "net_percent_open_interest": 25.865396195047158,
-        "net_position": 88059,
-        "open_interest": 340451,
-        "sample_size": 177,
-        "z_score_3_year": 0.100135,
+        "change_12_weeks": 0.986894,
+        "change_8_weeks": 0.224745,
+        "net_percent_open_interest": 25.373323133083147,
+        "net_position": 84244,
+        "open_interest": 332018,
+        "sample_size": 178,
+        "z_score_3_year": 0.008643,
         "z_score_3_year_sample_size": 156
       },
       "unavailability_reason": null,
       "unit": "percent_open_interest",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
-      "value": 25.865396
+      "updated_at": "2026-12-05T03:43:21.447518Z",
+      "value": 25.373323
     },
     "cftc_nasdaq100_consolidated_leveraged_funds_net_pct_oi": {
       "availability": "ACTIVE_PROXY",
       "changes": {
-        "eight_weeks": 10.846794,
-        "five_observations": 1.63885,
-        "four_weeks": 0.944524,
-        "one_observation": 2.916312,
-        "one_week": 2.916312,
-        "twelve_weeks": 4.5782,
-        "twenty_observations": 21.538627
+        "eight_weeks": 4.39006,
+        "five_observations": -2.597928,
+        "four_weeks": -6.578301,
+        "one_observation": -3.542452,
+        "one_week": -3.542452,
+        "twelve_weeks": 7.155881,
+        "twenty_observations": 21.540801
       },
       "context": {
         "confidence": "HIGH",
@@ -1976,21 +1976,21 @@
         "contract_code": "20974+",
         "contract_name": "NASDAQ-100 Consolidated",
         "contract_units": "(NASDAQ 100 INDEX X $20)",
-        "leveraged_funds_pct_long": 16.4,
-        "leveraged_funds_pct_short": 17.5,
-        "leveraged_funds_spread": 19571,
-        "long_position": 55852,
+        "leveraged_funds_pct_long": 16.3,
+        "leveraged_funds_pct_short": 20.9,
+        "leveraged_funds_spread": 16194,
+        "long_position": 53998,
         "market_and_exchange_name": "NASDAQ-100 Consolidated - CHICAGO MERCANTILE EXCHANGE",
-        "net_position": -3576,
-        "open_interest": 340451,
-        "released_at": "2026-11-30T20:30:29.228000Z",
+        "net_position": -15249,
+        "open_interest": 332018,
+        "released_at": "2026-12-04T20:30:08.787000Z",
         "report_type": "TFF_FUTURES_ONLY",
-        "row_id": "row-nhs9.b88k-hs4b",
-        "short_position": 59428,
-        "source_report_id": "26112420974+F",
+        "row_id": "row-xv8u-e8mx-j369",
+        "short_position": 69247,
+        "source_report_id": "26120120974+F",
         "trader_category": "leveraged_funds"
       },
-      "expected_next_update": "2026-12-04",
+      "expected_next_update": "2026-12-11",
       "frequency": "weekly",
       "interpretation": null,
       "label": "CFTC Nasdaq-100 consolidated leveraged-funds net % OI",
@@ -2012,11 +2012,11 @@
         "why_it_matters": "It is a transparent proxy for changes in leveraged Nasdaq-100 futures positioning."
       },
       "metric_id": "cftc_nasdaq100_consolidated_leveraged_funds_net_pct_oi",
-      "observation_date": "2026-11-24",
+      "observation_date": "2026-12-01",
       "provenance": [
         {
           "name": "CFTC Public Reporting Environment",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
           "source_id": "cftc_pre",
           "tier": "OFFICIAL",
@@ -2026,17 +2026,13 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
-        "last_success_at": "2026-12-04T15:36:04.682897Z",
-        "sample_size": 177,
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
+        "sample_size": 178,
         "status": "OK"
       },
-      "released_at": "2026-11-30T20:30:29.228000Z",
+      "released_at": "2026-12-04T20:30:08.787000Z",
       "short_series": [
-        {
-          "date": "2026-06-30",
-          "value": -26.950383
-        },
         {
           "date": "2026-07-07",
           "value": -22.588998
@@ -2120,30 +2116,34 @@
         {
           "date": "2026-11-24",
           "value": -1.050371
+        },
+        {
+          "date": "2026-12-01",
+          "value": -4.592823
         }
       ],
       "source": {
         "name": "CFTC Public Reporting Environment",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
         "source_id": "cftc_pre",
         "tier": "OFFICIAL",
         "url": "https://publicreporting.cftc.gov/"
       },
       "statistics": {
-        "change_12_weeks": 4.5782,
-        "change_8_weeks": 10.846794,
-        "net_percent_open_interest": -1.0503714190882094,
-        "net_position": -3576,
-        "open_interest": 340451,
-        "sample_size": 177,
-        "z_score_3_year": 1.615023,
+        "change_12_weeks": 7.155881,
+        "change_8_weeks": 4.39006,
+        "net_percent_open_interest": -4.592823280665506,
+        "net_position": -15249,
+        "open_interest": 332018,
+        "sample_size": 178,
+        "z_score_3_year": 1.128952,
         "z_score_3_year_sample_size": 156
       },
       "unavailability_reason": null,
       "unit": "percent_open_interest",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
-      "value": -1.050371
+      "updated_at": "2026-12-05T03:43:21.447518Z",
+      "value": -4.592823
     },
     "cross_asset_correlation": {
       "availability": "UNAVAILABLE_FREE",
@@ -2719,7 +2719,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -2727,7 +2727,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -2737,7 +2737,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
         "last_success_at": "2026-12-04T15:36:04.682897Z",
         "sample_size": 579,
         "status": "OK"
@@ -2835,7 +2835,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -2853,7 +2853,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": -1.0
     },
     "fed_total_assets": {
@@ -2939,7 +2939,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T11:18:20.422692Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -2949,8 +2949,8 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T11:18:20.422692Z",
-        "last_success_at": "2026-12-04T11:18:20.422692Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
         "sample_size": 330,
         "status": "OK"
       },
@@ -3047,7 +3047,7 @@
       ],
       "source": {
         "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-        "retrieved_at": "2026-12-04T11:18:20.422692Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
         "source_id": "fred_government",
         "tier": "DISTRIBUTOR",
@@ -3061,7 +3061,7 @@
       },
       "unavailability_reason": null,
       "unit": "USD bn",
-      "updated_at": "2026-12-04T11:18:20.422692Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": 6737.773
     },
     "finra_margin_debt": {
@@ -4541,7 +4541,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -4549,7 +4549,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -4559,7 +4559,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
         "last_success_at": "2026-12-04T15:36:04.682897Z",
         "sample_size": 579,
         "status": "OK"
@@ -4657,7 +4657,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -4675,7 +4675,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": -2.0
     },
     "on_rrp_accepted": {
@@ -5076,7 +5076,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T11:18:20.422692Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -5086,8 +5086,8 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T11:18:20.422692Z",
-        "last_success_at": "2026-12-04T11:18:20.422692Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
         "sample_size": 330,
         "status": "OK"
       },
@@ -5184,7 +5184,7 @@
       ],
       "source": {
         "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-        "retrieved_at": "2026-12-04T11:18:20.422692Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
         "source_id": "fred_government",
         "tier": "DISTRIBUTOR",
@@ -5200,7 +5200,7 @@
       },
       "unavailability_reason": null,
       "unit": "USD bn",
-      "updated_at": "2026-12-04T11:18:20.422692Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": 2905.422
     },
     "sec_form4_nonderivative_ps_count_ratio_20d": {
@@ -5213,7 +5213,7 @@
         "twenty_observations": 0.062469
       },
       "context": {
-        "confidence": "HIGH",
+        "confidence": "MEDIUM",
         "dollar_status_20d": "PUBLISHED",
         "dollar_status_5d": "PUBLISHED",
         "ex_10b5_scope": "EXPLICIT_FALSE_ONLY",
@@ -5249,7 +5249,7 @@
       "provenance": [
         {
           "name": "SEC EDGAR APIs and filing data",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "Cite the filing and accession; do not republish long issuer-authored passages.",
           "source_id": "sec_edgar",
           "tier": "OFFICIAL",
@@ -5257,12 +5257,12 @@
         }
       ],
       "quality": {
-        "failure_reason": null,
-        "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+        "failure_reason": "SEC Form 4 collection incomplete: conflicting duplicate accession metadata; incomplete index days: 2026-11-06",
+        "freshness": "STALE",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
         "last_success_at": "2026-12-04T15:36:04.682897Z",
         "sample_size": 76,
-        "status": "OK"
+        "status": "STALE"
       },
       "released_at": "2026-12-04T02:58:18Z",
       "short_series": [
@@ -5357,7 +5357,7 @@
       ],
       "source": {
         "name": "SEC EDGAR APIs and filing data",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "Cite the filing and accession; do not republish long issuer-authored passages.",
         "source_id": "sec_edgar",
         "tier": "OFFICIAL",
@@ -5776,7 +5776,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -5784,7 +5784,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -5794,7 +5794,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
         "last_success_at": "2026-12-04T15:36:04.682897Z",
         "sample_size": 576,
         "status": "OK"
@@ -5892,7 +5892,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -5910,7 +5910,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": 3.0
     },
     "spx_0dte_share": {
@@ -6838,7 +6838,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T11:18:20.422692Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -6848,8 +6848,8 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T11:18:20.422692Z",
-        "last_success_at": "2026-12-04T11:18:20.422692Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+        "last_success_at": "2026-12-05T03:43:21.447518Z",
         "sample_size": 330,
         "status": "OK"
       },
@@ -6946,7 +6946,7 @@
       ],
       "source": {
         "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-        "retrieved_at": "2026-12-04T11:18:20.422692Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
         "source_id": "fred_government",
         "tier": "DISTRIBUTOR",
@@ -6960,7 +6960,7 @@
       },
       "unavailability_reason": null,
       "unit": "USD bn",
-      "updated_at": "2026-12-04T11:18:20.422692Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": 962.7
     },
     "tgcr": {
@@ -7246,7 +7246,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -7254,7 +7254,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-04T15:36:04.682897Z",
+          "retrieved_at": "2026-12-05T03:43:21.447518Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -7264,7 +7264,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
         "last_success_at": "2026-12-04T15:36:04.682897Z",
         "sample_size": 576,
         "status": "OK"
@@ -7362,7 +7362,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-04T15:36:04.682897Z",
+        "retrieved_at": "2026-12-05T03:43:21.447518Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -7380,7 +7380,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "value": 1.0
     },
     "trend_following_positioning_proxy": {
@@ -7521,30 +7521,30 @@
     }
   },
   "overall_assessment": "STRESS",
-  "pipeline_updated_at": "2026-12-04T15:36:04.682897Z",
+  "pipeline_updated_at": "2026-12-05T03:43:21.447518Z",
   "schema_version": "2.3.0",
   "source_health": {
     "error": 0,
     "not_applicable": 0,
     "not_released_yet": 0,
-    "ok": 11,
-    "stale": 0
+    "ok": 10,
+    "stale": 1
   },
   "sources": {
     "cftc_tff_futures_only": {
       "collector_id": "cftc_tff_futures_only",
-      "expected_next_update": "2026-12-04",
+      "expected_next_update": "2026-12-11",
       "failure_reason": null,
       "freshness": "FRESH",
-      "last_attempt_at": "2026-12-04T15:36:04.682897Z",
-      "last_success_at": "2026-12-04T15:36:04.682897Z",
+      "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+      "last_success_at": "2026-12-05T03:43:21.447518Z",
       "name": "CFTC Public Reporting Environment",
-      "observation_date": "2026-11-24",
-      "released_at": "2026-11-30T20:30:29.228000Z",
+      "observation_date": "2026-12-01",
+      "released_at": "2026-12-04T20:30:08.787000Z",
       "rights_note": "Attribute CFTC; third-party material remains subject to its own rights.",
       "status": "OK",
       "tier": "OFFICIAL",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "url": "https://publicreporting.cftc.gov/"
     },
     "fred_h41": {
@@ -7552,15 +7552,15 @@
       "expected_next_update": "2026-12-03",
       "failure_reason": null,
       "freshness": "FRESH",
-      "last_attempt_at": "2026-12-04T11:18:20.422692Z",
-      "last_success_at": "2026-12-04T11:18:20.422692Z",
+      "last_attempt_at": "2026-12-05T03:43:21.447518Z",
+      "last_success_at": "2026-12-05T03:43:21.447518Z",
       "name": "Federal Reserve Economic Data API, reviewed government-origin series",
       "observation_date": "2026-12-02",
       "released_at": null,
       "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
       "status": "OK",
       "tier": "DISTRIBUTOR",
-      "updated_at": "2026-12-04T11:18:20.422692Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "url": "https://fred.stlouisfed.org/docs/api/fred/"
     },
     "fred_iorb": {
@@ -7662,17 +7662,17 @@
     "sec_form4_daily_index": {
       "collector_id": "sec_form4_daily_index",
       "expected_next_update": "2026-12-04",
-      "failure_reason": null,
-      "freshness": "FRESH",
-      "last_attempt_at": "2026-12-04T15:36:04.682897Z",
+      "failure_reason": "SEC Form 4 collection incomplete: conflicting duplicate accession metadata; incomplete index days: 2026-11-06",
+      "freshness": "STALE",
+      "last_attempt_at": "2026-12-05T03:43:21.447518Z",
       "last_success_at": "2026-12-04T15:36:04.682897Z",
       "name": "SEC EDGAR APIs and filing data",
       "observation_date": "2026-12-03",
       "released_at": "2026-12-04T02:58:18Z",
       "rights_note": "Cite the filing and accession; do not republish long issuer-authored passages.",
-      "status": "OK",
+      "status": "STALE",
       "tier": "OFFICIAL",
-      "updated_at": "2026-12-04T15:36:04.682897Z",
+      "updated_at": "2026-12-05T03:43:21.447518Z",
       "url": "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"
     },
     "treasury_auctions": {
@@ -7708,7 +7708,7 @@
       "url": "https://fiscaldata.treasury.gov/api-documentation/"
     }
   },
-  "stale_count": 0,
+  "stale_count": 1,
   "switches": {
     "fundamental_exit": {
       "assessment": null,
