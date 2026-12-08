@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-12-04",
+  "expected_next_update": "2026-12-08",
   "frequency": "business_daily",
   "label": "SOFR",
   "metric_id": "sofr",
-  "observation_date": "2026-12-03",
+  "observation_date": "2026-12-07",
   "observations": [
     {
       "date": "2024-08-12",
@@ -2309,26 +2309,34 @@
     {
       "date": "2026-12-03",
       "value": 3.93
+    },
+    {
+      "date": "2026-12-04",
+      "value": 3.91
+    },
+    {
+      "date": "2026-12-07",
+      "value": 3.91
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-12-05T16:02:03.653977Z",
-    "last_success_at": "2026-12-05T16:02:03.653977Z",
-    "sample_size": 576,
+    "last_attempt_at": "2026-12-08T19:14:54.884806Z",
+    "last_success_at": "2026-12-08T19:14:54.884806Z",
+    "sample_size": 578,
     "status": "OK"
   },
   "released_at": null,
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Bank of New York Markets Data API",
-    "retrieved_at": "2026-12-05T16:02:03.653977Z",
+    "retrieved_at": "2026-12-08T19:14:54.884806Z",
     "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
     "source_id": "nyfed_markets",
     "tier": "OFFICIAL",
     "url": "https://markets.newyorkfed.org/static/docs/markets-api.html"
   },
   "unit": "percent",
-  "updated_at": "2026-12-05T16:02:03.653977Z"
+  "updated_at": "2026-12-08T19:14:54.884806Z"
 }
