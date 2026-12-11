@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-12-03",
+  "expected_next_update": "2026-12-10",
   "frequency": "weekly",
   "label": "Federal Reserve total assets",
   "metric_id": "fed_total_assets",
-  "observation_date": "2026-12-02",
+  "observation_date": "2026-12-09",
   "observations": [
     {
       "date": "2020-08-12",
@@ -1325,26 +1325,30 @@
     {
       "date": "2026-12-02",
       "value": 6737.773
+    },
+    {
+      "date": "2026-12-09",
+      "value": 6743.107
     }
   ],
   "quality": {
     "failure_reason": null,
-    "freshness": "LATE",
-    "last_attempt_at": "2026-12-05T03:43:21.447518Z",
-    "last_success_at": "2026-12-05T03:43:21.447518Z",
-    "sample_size": 330,
-    "status": "NOT_RELEASED_YET"
+    "freshness": "FRESH",
+    "last_attempt_at": "2026-12-11T11:48:41.841367Z",
+    "last_success_at": "2026-12-11T11:48:41.841367Z",
+    "sample_size": 331,
+    "status": "OK"
   },
   "released_at": null,
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-    "retrieved_at": "2026-12-05T03:43:21.447518Z",
+    "retrieved_at": "2026-12-11T11:48:41.841367Z",
     "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
     "source_id": "fred_government",
     "tier": "DISTRIBUTOR",
     "url": "https://fred.stlouisfed.org/docs/api/fred/"
   },
   "unit": "USD bn",
-  "updated_at": "2026-12-05T03:43:21.447518Z"
+  "updated_at": "2026-12-11T11:48:41.841367Z"
 }

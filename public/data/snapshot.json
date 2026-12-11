@@ -4,19 +4,19 @@
   "alerts": [
     {
       "detail": "技術事件只降低 confidence；severity 由獨立 evidence blocks 決定。",
-      "level": "UNAVAILABLE",
+      "level": "WATCH",
       "title": "Liquidity Fuel P0 assessment"
     }
   ],
   "composite": {
-    "confidence": "LOW",
+    "confidence": "HIGH",
     "elevated_triggered": false,
     "funding_confirmation_count": 0,
     "funding_confirmation_ids": [],
     "latest_above_watch_threshold": false,
-    "level": "UNAVAILABLE",
+    "level": "WATCH",
     "positive_streak_met": true,
-    "quality_status": "NOT_RELEASED_YET",
+    "quality_status": "OK",
     "reserve_4w_at_or_below_trailing_5y_p10": false,
     "srf_positive_operation_days_latest_3": 3,
     "stress_reasons": [],
@@ -27,12 +27,12 @@
       "positive_streak_observations": 3,
       "sofr_iorb_watch_bp": 3.0
     },
-    "watch_triggered": false
+    "watch_triggered": true
   },
   "decision_models": {
     "p0_video_liquidity": {
       "availability_reason": null,
-      "confidence": "MEDIUM",
+      "confidence": "HIGH",
       "crisis_context": {
         "as_of": null,
         "note": null,
@@ -40,9 +40,9 @@
         "reviewer": null,
         "status": "UNKNOWN"
       },
-      "data_status": "LAST_GOOD",
+      "data_status": "CURRENT",
       "enabled": true,
-      "evaluated_at": "2026-12-10T23:42:15.925396Z",
+      "evaluated_at": "2026-12-11T11:48:41.841367Z",
       "formulas": {
         "extreme": {
           "candidate": false,
@@ -64,17 +64,17 @@
               ],
               "clause_id": "reserve_below_extreme",
               "current_unit": "USD bn",
-              "current_value": 2905.422,
-              "evaluation_state": "LAST_GOOD",
-              "freshness": "LATE",
+              "current_value": 2992.295,
+              "evaluation_state": "CURRENT",
+              "freshness": "FRESH",
               "label": "Reserve Balances < 2.5T",
               "met": false,
               "metric_id": "reserve_balances",
               "note": "This threshold belongs to the cited source model, not all reserve regimes.",
-              "observation_date": "2026-12-02",
+              "observation_date": "2026-12-09",
               "operator": "<",
               "order": 1,
-              "quality_status": "NOT_RELEASED_YET",
+              "quality_status": "OK",
               "released_at": null,
               "threshold": 2500.0,
               "threshold_unit": "USD bn"
@@ -96,17 +96,17 @@
               ],
               "clause_id": "reserve_rapid_decline",
               "current_unit": "USD bn",
-              "current_value": -24.666,
-              "evaluation_state": "LAST_GOOD",
-              "freshness": "LATE",
+              "current_value": 31.692,
+              "evaluation_state": "CURRENT",
+              "freshness": "FRESH",
               "label": "Four-week decline ≤ trailing five-year p10",
               "met": false,
               "metric_id": "reserve_balances",
               "note": "The current four-week change is compared with the precomputed trailing p10.",
-              "observation_date": "2026-12-02",
+              "observation_date": "2026-12-09",
               "operator": "<=",
               "order": 2,
-              "quality_status": "NOT_RELEASED_YET",
+              "quality_status": "OK",
               "released_at": null,
               "threshold": -198.96,
               "threshold_unit": "USD bn"
@@ -201,17 +201,17 @@
               ],
               "clause_id": "reserve_below_red",
               "current_unit": "USD bn",
-              "current_value": 2905.422,
-              "evaluation_state": "LAST_GOOD",
-              "freshness": "LATE",
+              "current_value": 2992.295,
+              "evaluation_state": "CURRENT",
+              "freshness": "FRESH",
               "label": "Reserve Balances < 2.8T",
               "met": false,
               "metric_id": "reserve_balances",
               "note": "This source-model threshold is not a Federal Reserve official crisis line.",
-              "observation_date": "2026-12-02",
+              "observation_date": "2026-12-09",
               "operator": "<",
               "order": 2,
-              "quality_status": "NOT_RELEASED_YET",
+              "quality_status": "OK",
               "released_at": null,
               "threshold": 2800.0,
               "threshold_unit": "USD bn"
@@ -304,17 +304,17 @@
                   ],
                   "clause_id": "reserve_below_red",
                   "current_unit": "USD bn",
-                  "current_value": 2905.422,
-                  "evaluation_state": "LAST_GOOD",
-                  "freshness": "LATE",
+                  "current_value": 2992.295,
+                  "evaluation_state": "CURRENT",
+                  "freshness": "FRESH",
                   "label": "Reserve Balances < 2.8T",
                   "met": false,
                   "metric_id": "reserve_balances",
                   "note": "This source-model threshold is not a Federal Reserve official crisis line.",
-                  "observation_date": "2026-12-02",
+                  "observation_date": "2026-12-09",
                   "operator": "<",
                   "order": 2,
-                  "quality_status": "NOT_RELEASED_YET",
+                  "quality_status": "OK",
                   "released_at": null,
                   "threshold": 2800.0,
                   "threshold_unit": "USD bn"
@@ -419,17 +419,17 @@
               ],
               "clause_id": "reserve_below_yellow",
               "current_unit": "USD bn",
-              "current_value": 2905.422,
-              "evaluation_state": "LAST_GOOD",
-              "freshness": "LATE",
+              "current_value": 2992.295,
+              "evaluation_state": "CURRENT",
+              "freshness": "FRESH",
               "label": "Reserve Balances < 2.9T",
               "met": false,
               "metric_id": "reserve_balances",
               "note": "This source-model threshold is not a universal reserve-scarcity boundary.",
-              "observation_date": "2026-12-02",
+              "observation_date": "2026-12-09",
               "operator": "<",
               "order": 2,
-              "quality_status": "NOT_RELEASED_YET",
+              "quality_status": "OK",
               "released_at": null,
               "threshold": 2900.0,
               "threshold_unit": "USD bn"
@@ -451,17 +451,17 @@
               ],
               "clause_id": "reserve_change_4w_negative",
               "current_unit": "USD bn",
-              "current_value": -24.666,
-              "evaluation_state": "LAST_GOOD",
-              "freshness": "LATE",
+              "current_value": 31.692,
+              "evaluation_state": "CURRENT",
+              "freshness": "FRESH",
               "label": "Four-week Reserve Balances change < 0",
-              "met": true,
+              "met": false,
               "metric_id": "reserve_balances",
               "note": "A negative change establishes direction only; it does not by itself mean stress.",
-              "observation_date": "2026-12-02",
+              "observation_date": "2026-12-09",
               "operator": "<",
               "order": 3,
-              "quality_status": "NOT_RELEASED_YET",
+              "quality_status": "OK",
               "released_at": null,
               "threshold": 0,
               "threshold_unit": "USD bn"
@@ -727,8 +727,7 @@
       ],
       "notes": [
         "Video-model thresholds are source-specific reference rules, not universal reserve-scarcity laws.",
-        "This decision model does not replace the audited NORMAL/WATCH/ELEVATED/STRESS P0 engine.",
-        "At least one clause uses a last-good value because a new release is not yet available."
+        "This decision model does not replace the audited NORMAL/WATCH/ELEVATED/STRESS P0 engine."
       ],
       "operationalizations": {
         "exclude_technical_exercises": true,
@@ -795,17 +794,17 @@
     "bullets": [
       {
         "alternative": "單一日變化亦可能來自結算、稅款或市場微結構，唔等於準備金短缺。",
-        "confidence": "LOW",
+        "confidence": "HIGH",
         "confirmation": "EFFR/TGCR/BGCR 當中 0 條同時向上確認。",
-        "judgment": "Deterministic P0 assessment：UNAVAILABLE；Overview overall 只代表 Liquidity Fuel。",
+        "judgment": "Deterministic P0 assessment：WATCH；Overview overall 只代表 Liquidity Fuel。",
         "meaning": "正數代表 secured overnight funding 相對 IORB 變貴。",
         "metric_id": "sofr_iorb_spread_bp",
         "observation": "SOFR−IORB 最新為 +1.0 bp。"
       }
     ],
-    "headline": "P0 證據不足，今次不作中性推斷。"
+    "headline": "SOFR−IORB 已觸發初步監察條件。"
   },
-  "generated_at": "2026-12-10T23:42:15.925396Z",
+  "generated_at": "2026-12-11T11:48:41.841367Z",
   "manual_ready_count": 3,
   "market_date": "2026-12-09",
   "metrics": {
@@ -1165,7 +1164,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -1173,7 +1172,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -1183,7 +1182,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-10T23:42:15.925396Z",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
         "last_success_at": "2026-12-10T23:42:15.925396Z",
         "sample_size": 580,
         "status": "OK"
@@ -1281,7 +1280,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-10T23:42:15.925396Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -1299,7 +1298,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-10T23:42:15.925396Z",
+      "updated_at": "2026-12-11T11:48:41.841367Z",
       "value": -1.0
     },
     "cboe_skew_tail_risk_proxy": {
@@ -2716,7 +2715,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -2724,7 +2723,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -2734,7 +2733,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-10T23:42:15.925396Z",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
         "last_success_at": "2026-12-10T23:42:15.925396Z",
         "sample_size": 583,
         "status": "OK"
@@ -2832,7 +2831,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-10T23:42:15.925396Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -2850,41 +2849,41 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-10T23:42:15.925396Z",
+      "updated_at": "2026-12-11T11:48:41.841367Z",
       "value": -1.0
     },
     "fed_total_assets": {
       "availability": "ACTIVE_FREE",
       "changes": {
-        "eight_weeks": -9.787,
-        "five_observations": -7.862,
-        "four_weeks": -10.372,
-        "one_observation": 5.729,
-        "one_week": 5.729,
-        "twelve_weeks": -2.846,
-        "twenty_observations": -5.255
+        "eight_weeks": -12.532,
+        "five_observations": -5.038,
+        "four_weeks": -15.76,
+        "one_observation": 5.334,
+        "one_week": 5.334,
+        "twelve_weeks": -3.441,
+        "twenty_observations": -4.271
       },
       "context": {
-        "confidence": "MEDIUM",
+        "confidence": "HIGH",
         "is_proxy": false,
         "technical_flags": []
       },
-      "expected_next_update": "2026-12-03",
+      "expected_next_update": "2026-12-10",
       "frequency": "weekly",
       "interpretation": {
         "cannot_infer": "資產收縮唔可以單獨證明市場壓力或者預測風險資產方向。",
         "classification_type": "DIRECTIONAL",
-        "confidence": "MEDIUM",
+        "confidence": "HIGH",
         "confirm_with": [
           "reserve_balances",
           "tga_daily",
           "on_rrp_accepted"
         ],
         "current_reasons": [
-          "4W impulse：-10.372 USD bn。",
-          "Expanding prior impulses：325；最低要求 104。"
+          "4W impulse：-15.76 USD bn。",
+          "Expanding prior impulses：326；最低要求 104。"
         ],
-        "data_state": "LAST_GOOD",
+        "data_state": "CURRENT",
         "headline": "Fed assets 4W impulse 狀態：BROADLY_FLAT。",
         "impact": "TIGHTENING",
         "next_boundary": null,
@@ -2901,13 +2900,13 @@
             "basis": "STATISTICAL_BAND",
             "kind": "PERCENTILE_GAUGE",
             "label": "4W ASSET IMPULSE",
-            "percentile": 0.56,
-            "sample_size": 325,
+            "percentile": 0.515337,
+            "sample_size": 326,
             "slope": null,
             "slope_unit": "USD bn/observation",
             "state": "BROADLY_FLAT",
             "unit": "USD bn",
-            "value": -10.372
+            "value": -15.76
           }
         ],
         "what_it_measures": "Federal Reserve H.4.1 總資產及其四周變化。"
@@ -2932,11 +2931,11 @@
         "why_it_matters": "Weekly change shows the broad direction of balance-sheet runoff or expansion."
       },
       "metric_id": "fed_total_assets",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-09",
       "provenance": [
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-05T03:43:21.447518Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -2945,18 +2944,14 @@
       ],
       "quality": {
         "failure_reason": null,
-        "freshness": "LATE",
-        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
-        "last_success_at": "2026-12-05T03:43:21.447518Z",
-        "sample_size": 330,
-        "status": "NOT_RELEASED_YET"
+        "freshness": "FRESH",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
+        "last_success_at": "2026-12-11T11:48:41.841367Z",
+        "sample_size": 331,
+        "status": "OK"
       },
       "released_at": null,
       "short_series": [
-        {
-          "date": "2026-07-08",
-          "value": 6735.609
-        },
         {
           "date": "2026-07-15",
           "value": 6743.028
@@ -3040,26 +3035,30 @@
         {
           "date": "2026-12-02",
           "value": 6737.773
+        },
+        {
+          "date": "2026-12-09",
+          "value": 6743.107
         }
       ],
       "source": {
         "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-        "retrieved_at": "2026-12-05T03:43:21.447518Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
         "source_id": "fred_government",
         "tier": "DISTRIBUTOR",
         "url": "https://fred.stlouisfed.org/docs/api/fred/"
       },
       "statistics": {
-        "change_1w": 5.729,
-        "change_4w": -10.372,
-        "level": 6737.773,
-        "observations_used": 330
+        "change_1w": 5.334,
+        "change_4w": -15.76,
+        "level": 6743.107,
+        "observations_used": 331
       },
       "unavailability_reason": null,
       "unit": "USD bn",
-      "updated_at": "2026-12-05T03:43:21.447518Z",
-      "value": 6737.773
+      "updated_at": "2026-12-11T11:48:41.841367Z",
+      "value": 6743.107
     },
     "finra_margin_debt": {
       "availability": "UNAVAILABLE_FREE",
@@ -4538,7 +4537,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -4546,7 +4545,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -4556,7 +4555,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-10T23:42:15.925396Z",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
         "last_success_at": "2026-12-10T23:42:15.925396Z",
         "sample_size": 583,
         "status": "OK"
@@ -4654,7 +4653,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-10T23:42:15.925396Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -4672,7 +4671,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-10T23:42:15.925396Z",
+      "updated_at": "2026-12-11T11:48:41.841367Z",
       "value": -2.0
     },
     "on_rrp_accepted": {
@@ -4903,25 +4902,25 @@
     "reserve_balances": {
       "availability": "ACTIVE_FREE",
       "changes": {
-        "eight_weeks": -124.237,
-        "five_observations": 11.652,
-        "four_weeks": -24.666,
-        "one_observation": -58.245,
-        "one_week": -58.245,
-        "twelve_weeks": -85.888,
-        "twenty_observations": -237.299
+        "eight_weeks": -29.845,
+        "five_observations": 62.207,
+        "four_weeks": 31.692,
+        "one_observation": 86.873,
+        "one_week": 86.873,
+        "twelve_weeks": -21.499,
+        "twenty_observations": -69.854
       },
       "context": {
-        "confidence": "MEDIUM",
+        "confidence": "HIGH",
         "is_proxy": false,
         "technical_flags": []
       },
-      "expected_next_update": "2026-12-03",
+      "expected_next_update": "2026-12-10",
       "frequency": "weekly",
       "interpretation": {
         "cannot_infer": "影片門檻唔係 Fed 官方跨時期危機線；準備金需求會隨制度改變。",
         "classification_type": "SOURCE_PLUS_STATISTICAL",
-        "confidence": "MEDIUM",
+        "confidence": "HIGH",
         "confirm_with": [
           "sofr_iorb_spread_bp",
           "srf_accepted",
@@ -4929,22 +4928,22 @@
           "fed_total_assets"
         ],
         "current_reasons": [
-          "最新 level 為 2905.42 USD bn。",
-          "4W change：-24.666 USD bn；既有 trailing-5Y p10：-198.96。"
+          "最新 level 為 2992.3 USD bn。",
+          "4W change：31.692 USD bn；既有 trailing-5Y p10：-198.96。"
         ],
-        "data_state": "LAST_GOOD",
-        "headline": "Reserve level 為 ABOVE_VIDEO_YELLOW_ZONE；4W speed 為 ORDINARY_DRAIN。",
-        "impact": "TIGHTENING",
+        "data_state": "CURRENT",
+        "headline": "Reserve level 為 ABOVE_VIDEO_YELLOW_ZONE；4W speed 為 REPLENISHING。",
+        "impact": "EASING",
         "next_boundary": {
           "basis": "VIDEO_SOURCE_RULE",
-          "current": 2905.422,
-          "distance": 5.422,
+          "current": 2992.295,
+          "distance": 92.295,
           "label": "VIDEO YELLOW ZONE",
           "rule": "reserve level falls below next source line",
           "threshold": 2900.0,
           "unit": "USD bn"
         },
-        "numeric_direction": "FALLING",
+        "numeric_direction": "RISING",
         "role": "RESERVE_STOCK",
         "rule_basis": [
           "VIDEO_SOURCE_RULE",
@@ -4952,7 +4951,7 @@
           "STATISTICAL_BAND"
         ],
         "severity": "NORMAL",
-        "state": "ABOVE_VIDEO_YELLOW_ZONE · ORDINARY_DRAIN",
+        "state": "ABOVE_VIDEO_YELLOW_ZONE · REPLENISHING",
         "views": [
           {
             "kind": "REGIME_LADDER",
@@ -5011,10 +5010,10 @@
             "note": "Trailing-5Y p10 uses 260 change endpoints; the source level zones remain separate.",
             "rows": [
               {
-                "active": false,
+                "active": true,
                 "basis": "DASHBOARD_OPERATIONALIZATION",
                 "label": "REPLENISHING",
-                "met": false,
+                "met": true,
                 "operator": ">",
                 "rule": "4W reserve change > 0",
                 "threshold": 0.0,
@@ -5022,10 +5021,10 @@
                 "upper_threshold": null
               },
               {
-                "active": true,
+                "active": false,
                 "basis": "STATISTICAL_BAND",
                 "label": "ORDINARY DRAIN",
-                "met": true,
+                "met": false,
                 "operator": "> p10 AND <=",
                 "rule": "trailing-5Y p10 < 4W reserve change <= 0",
                 "threshold": -198.96,
@@ -5069,11 +5068,11 @@
         "why_it_matters": "The level and four-week change provide balance-sheet context for funding spreads."
       },
       "metric_id": "reserve_balances",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-09",
       "provenance": [
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-05T03:43:21.447518Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -5082,18 +5081,14 @@
       ],
       "quality": {
         "failure_reason": null,
-        "freshness": "LATE",
-        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
-        "last_success_at": "2026-12-05T03:43:21.447518Z",
-        "sample_size": 330,
-        "status": "NOT_RELEASED_YET"
+        "freshness": "FRESH",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
+        "last_success_at": "2026-12-11T11:48:41.841367Z",
+        "sample_size": 331,
+        "status": "OK"
       },
       "released_at": null,
       "short_series": [
-        {
-          "date": "2026-07-08",
-          "value": 3098.911
-        },
         {
           "date": "2026-07-15",
           "value": 3142.721
@@ -5177,28 +5172,32 @@
         {
           "date": "2026-12-02",
           "value": 2905.422
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2992.295
         }
       ],
       "source": {
         "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-        "retrieved_at": "2026-12-05T03:43:21.447518Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
         "source_id": "fred_government",
         "tier": "DISTRIBUTOR",
         "url": "https://fred.stlouisfed.org/docs/api/fred/"
       },
       "statistics": {
-        "change_1w": -58.245,
-        "change_4w": -24.666,
-        "level": 2905.422,
-        "observations_used": 330,
+        "change_1w": 86.873,
+        "change_4w": 31.692,
+        "level": 2992.295,
+        "observations_used": 331,
         "trailing_5y_p10": -198.96,
         "trailing_sample_size": 260
       },
       "unavailability_reason": null,
       "unit": "USD bn",
-      "updated_at": "2026-12-05T03:43:21.447518Z",
-      "value": 2905.422
+      "updated_at": "2026-12-11T11:48:41.841367Z",
+      "value": 2992.295
     },
     "sec_form4_nonderivative_ps_count_ratio_20d": {
       "availability": "ACTIVE_PROXY",
@@ -5773,7 +5772,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -5781,7 +5780,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -5791,7 +5790,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-10T23:42:15.925396Z",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
         "last_success_at": "2026-12-10T23:42:15.925396Z",
         "sample_size": 580,
         "status": "OK"
@@ -5889,7 +5888,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-10T23:42:15.925396Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -5907,7 +5906,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-10T23:42:15.925396Z",
+      "updated_at": "2026-12-11T11:48:41.841367Z",
       "value": 1.0
     },
     "spx_0dte_share": {
@@ -6757,37 +6756,37 @@
     "tga_weekly_h41": {
       "availability": "ACTIVE_FREE",
       "changes": {
-        "eight_weeks": 82.447,
-        "five_observations": -37.027,
-        "four_weeks": 5.525,
-        "one_observation": 60.662,
-        "one_week": 60.662,
-        "twelve_weeks": 79.365,
-        "twenty_observations": 206.482
+        "eight_weeks": -15.854,
+        "five_observations": -89.656,
+        "four_weeks": -46.851,
+        "one_observation": -95.181,
+        "one_week": -95.181,
+        "twelve_weeks": -9.509,
+        "twenty_observations": 37.896
       },
       "context": {
-        "confidence": "MEDIUM",
+        "confidence": "HIGH",
         "is_proxy": false,
         "technical_flags": []
       },
-      "expected_next_update": "2026-12-03",
+      "expected_next_update": "2026-12-10",
       "frequency": "weekly",
       "interpretation": {
         "cannot_infer": "Timing difference 或 divergence 唔會產生另一套 liquidity severity。",
         "classification_type": "CROSS_CHECK",
-        "confidence": "MEDIUM",
+        "confidence": "HIGH",
         "confirm_with": [
           "tga_daily"
         ],
         "current_reasons": [
-          "同日 absolute difference：18.035 USD bn。",
-          "Prior common-date sample：98；只作 cross-check。"
+          "同日 absolute difference：44.494 USD bn。",
+          "Prior common-date sample：99；只作 cross-check。"
         ],
-        "data_state": "LAST_GOOD",
+        "data_state": "CURRENT",
         "headline": "Weekly/daily TGA cross-check：INSUFFICIENT_HISTORY。",
         "impact": "AMBIGUOUS",
         "next_boundary": null,
-        "numeric_direction": "RISING",
+        "numeric_direction": "FALLING",
         "role": "CROSS_CHECK",
         "rule_basis": [
           "CONTEXT_ONLY",
@@ -6799,12 +6798,12 @@
           {
             "basis": "STATISTICAL_BAND",
             "comparison_metric_id": "tga_daily",
-            "difference": 18.035,
+            "difference": 44.494,
             "kind": "CROSS_CHECK",
             "label": "H.4.1 / FISCALDATA COMMON-DATE CHECK",
             "percentile": null,
             "primary_metric_id": "tga_weekly_h41",
-            "sample_size": 98,
+            "sample_size": 99,
             "state": "INSUFFICIENT_HISTORY",
             "unit": "USD bn"
           }
@@ -6831,11 +6830,11 @@
         "why_it_matters": "It cross-checks the higher-frequency Treasury daily balance within a weekly release."
       },
       "metric_id": "tga_weekly_h41",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-09",
       "provenance": [
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-05T03:43:21.447518Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -6844,18 +6843,14 @@
       ],
       "quality": {
         "failure_reason": null,
-        "freshness": "LATE",
-        "last_attempt_at": "2026-12-05T03:43:21.447518Z",
-        "last_success_at": "2026-12-05T03:43:21.447518Z",
-        "sample_size": 330,
-        "status": "NOT_RELEASED_YET"
+        "freshness": "FRESH",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
+        "last_success_at": "2026-12-11T11:48:41.841367Z",
+        "sample_size": 331,
+        "status": "OK"
       },
       "released_at": null,
       "short_series": [
-        {
-          "date": "2026-07-08",
-          "value": 774.062
-        },
         {
           "date": "2026-07-15",
           "value": 756.218
@@ -6939,26 +6934,30 @@
         {
           "date": "2026-12-02",
           "value": 962.7
+        },
+        {
+          "date": "2026-12-09",
+          "value": 867.519
         }
       ],
       "source": {
         "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-        "retrieved_at": "2026-12-05T03:43:21.447518Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
         "source_id": "fred_government",
         "tier": "DISTRIBUTOR",
         "url": "https://fred.stlouisfed.org/docs/api/fred/"
       },
       "statistics": {
-        "change_1w": 60.662,
-        "change_4w": 5.525,
-        "level": 962.7,
-        "observations_used": 330
+        "change_1w": -95.181,
+        "change_4w": -46.851,
+        "level": 867.519,
+        "observations_used": 331
       },
       "unavailability_reason": null,
       "unit": "USD bn",
-      "updated_at": "2026-12-05T03:43:21.447518Z",
-      "value": 962.7
+      "updated_at": "2026-12-11T11:48:41.841367Z",
+      "value": 867.519
     },
     "tgcr": {
       "availability": "ACTIVE_FREE",
@@ -7243,7 +7242,7 @@
       "provenance": [
         {
           "name": "Federal Reserve Bank of New York Markets Data API",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
           "source_id": "nyfed_markets",
           "tier": "OFFICIAL",
@@ -7251,7 +7250,7 @@
         },
         {
           "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-          "retrieved_at": "2026-12-10T23:42:15.925396Z",
+          "retrieved_at": "2026-12-11T11:48:41.841367Z",
           "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
           "source_id": "fred_government",
           "tier": "DISTRIBUTOR",
@@ -7261,7 +7260,7 @@
       "quality": {
         "failure_reason": null,
         "freshness": "FRESH",
-        "last_attempt_at": "2026-12-10T23:42:15.925396Z",
+        "last_attempt_at": "2026-12-11T11:48:41.841367Z",
         "last_success_at": "2026-12-10T23:42:15.925396Z",
         "sample_size": 580,
         "status": "OK"
@@ -7359,7 +7358,7 @@
       ],
       "source": {
         "name": "Federal Reserve Bank of New York Markets Data API",
-        "retrieved_at": "2026-12-10T23:42:15.925396Z",
+        "retrieved_at": "2026-12-11T11:48:41.841367Z",
         "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
         "source_id": "nyfed_markets",
         "tier": "OFFICIAL",
@@ -7377,7 +7376,7 @@
       },
       "unavailability_reason": null,
       "unit": "bp",
-      "updated_at": "2026-12-10T23:42:15.925396Z",
+      "updated_at": "2026-12-11T11:48:41.841367Z",
       "value": -1.0
     },
     "trend_following_positioning_proxy": {
@@ -7517,14 +7516,14 @@
       "value": null
     }
   },
-  "overall_assessment": "UNAVAILABLE",
-  "pipeline_updated_at": "2026-12-10T23:42:15.925396Z",
+  "overall_assessment": "WATCH",
+  "pipeline_updated_at": "2026-12-11T11:48:41.841367Z",
   "schema_version": "2.3.0",
   "source_health": {
     "error": 0,
     "not_applicable": 0,
-    "not_released_yet": 1,
-    "ok": 10,
+    "not_released_yet": 0,
+    "ok": 11,
     "stale": 0
   },
   "sources": {
@@ -7546,18 +7545,18 @@
     },
     "fred_h41": {
       "collector_id": "fred_h41",
-      "expected_next_update": "2026-12-03",
+      "expected_next_update": "2026-12-10",
       "failure_reason": null,
-      "freshness": "LATE",
-      "last_attempt_at": "2026-12-05T03:43:21.447518Z",
-      "last_success_at": "2026-12-05T03:43:21.447518Z",
+      "freshness": "FRESH",
+      "last_attempt_at": "2026-12-11T11:48:41.841367Z",
+      "last_success_at": "2026-12-11T11:48:41.841367Z",
       "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-      "observation_date": "2026-12-02",
+      "observation_date": "2026-12-09",
       "released_at": null,
       "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
-      "status": "NOT_RELEASED_YET",
+      "status": "OK",
       "tier": "DISTRIBUTOR",
-      "updated_at": "2026-12-05T03:43:21.447518Z",
+      "updated_at": "2026-12-11T11:48:41.841367Z",
       "url": "https://fred.stlouisfed.org/docs/api/fred/"
     },
     "fred_iorb": {
@@ -7758,13 +7757,13 @@
       "total_blocks": 4
     },
     "liquidity_fuel": {
-      "assessment": "UNAVAILABLE",
-      "available_blocks": 3,
-      "confidence": "LOW",
+      "assessment": "WATCH",
+      "available_blocks": 4,
+      "confidence": "HIGH",
       "evidence_blocks": [
         {
           "available": true,
-          "confidence": "LOW",
+          "confidence": "HIGH",
           "direction": "TIGHTER",
           "id": "funding_price",
           "label": "SOFR−IORB",
@@ -7774,7 +7773,7 @@
         },
         {
           "available": true,
-          "confidence": "LOW",
+          "confidence": "HIGH",
           "direction": "STABLE",
           "id": "funding_confirmations",
           "label": "EFFR / TGCR / BGCR confirmation",
@@ -7784,7 +7783,7 @@
         },
         {
           "available": true,
-          "confidence": "LOW",
+          "confidence": "HIGH",
           "direction": "MORE_USE",
           "id": "srf_backstop",
           "label": "SRF accepted",
@@ -7793,14 +7792,14 @@
           "triggered": true
         },
         {
-          "available": false,
-          "confidence": "UNKNOWN",
-          "direction": "UNKNOWN",
+          "available": true,
+          "confidence": "HIGH",
+          "direction": "STABLE",
           "id": "reserve_quantity",
           "label": "Reserve balances 4W",
-          "status": "UNAVAILABLE",
+          "status": "NO P10 BREACH",
           "summary": "2.9T/2.8T/2.5T 只係參考線，並非固定壓力門檻。",
-          "triggered": null
+          "triggered": false
         }
       ],
       "mode": "DETERMINISTIC",
