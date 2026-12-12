@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-12-10",
+  "expected_next_update": "2026-12-11",
   "frequency": "business_daily",
   "label": "EFFR−IORB spread",
   "metric_id": "effr_iorb_spread_bp",
-  "observation_date": "2026-12-09",
+  "observation_date": "2026-12-10",
   "observations": [
     {
       "date": "2024-08-12",
@@ -4086,26 +4086,33 @@
       "iorb_pct": 3.9,
       "market_rate_pct": 3.89,
       "value": -1.0
+    },
+    {
+      "date": "2026-12-10",
+      "iorb_observation_date": "2026-12-10",
+      "iorb_pct": 4.15,
+      "market_rate_pct": 4.14,
+      "value": -1.0
     }
   ],
   "quality": {
-    "failure_reason": "request failed after 3 attempts: HTTP Error 404: Not Found",
-    "freshness": "STALE",
-    "last_attempt_at": "2026-12-12T11:55:01.968893Z",
-    "last_success_at": "2026-12-12T00:04:18.824011Z",
-    "sample_size": 583,
-    "status": "STALE"
+    "failure_reason": null,
+    "freshness": "FRESH",
+    "last_attempt_at": "2026-12-12T22:52:25.553767Z",
+    "last_success_at": "2026-12-12T22:52:25.553767Z",
+    "sample_size": 584,
+    "status": "OK"
   },
   "released_at": null,
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Bank of New York Markets Data API",
-    "retrieved_at": "2026-12-12T11:55:01.968893Z",
+    "retrieved_at": "2026-12-12T22:52:25.553767Z",
     "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
     "source_id": "nyfed_markets",
     "tier": "OFFICIAL",
     "url": "https://markets.newyorkfed.org/static/docs/markets-api.html"
   },
   "unit": "bp",
-  "updated_at": "2026-12-12T00:04:18.824011Z"
+  "updated_at": "2026-12-12T22:52:25.553767Z"
 }
