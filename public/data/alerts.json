@@ -1,5 +1,11 @@
 {
-  "alerts": [],
-  "generated_at": "2026-12-16T02:44:45.630233Z",
+  "alerts": [
+    {
+      "detail": "技術事件只降低 confidence；severity 由獨立 evidence blocks 決定。",
+      "level": "ELEVATED",
+      "title": "Liquidity Fuel P0 assessment"
+    }
+  ],
+  "generated_at": "2026-12-16T17:43:57.630443Z",
   "schema_version": "2.3.0"
 }
