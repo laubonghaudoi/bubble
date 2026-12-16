@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-12-14",
+  "expected_next_update": "2026-12-16",
   "frequency": "business_daily",
   "label": "ON RRP accepted amount",
   "metric_id": "on_rrp_accepted",
-  "observation_date": "2026-12-11",
+  "observation_date": "2026-12-15",
   "observations": [
     {
       "date": "2025-01-10",
@@ -4795,26 +4795,46 @@
       "source_total_amt_submitted": 376000000.0,
       "submitted_usd_bn": 0.376,
       "value": 0.376
+    },
+    {
+      "date": "2026-12-14",
+      "operation_count": 1,
+      "released_at": "2026-12-14T18:15:21Z",
+      "source_amount_unit": "USD",
+      "source_total_amt_accepted": 329000000.0,
+      "source_total_amt_submitted": 329000000.0,
+      "submitted_usd_bn": 0.329,
+      "value": 0.329
+    },
+    {
+      "date": "2026-12-15",
+      "operation_count": 1,
+      "released_at": "2026-12-15T18:15:19Z",
+      "source_amount_unit": "USD",
+      "source_total_amt_accepted": 332000000.0,
+      "source_total_amt_submitted": 332000000.0,
+      "submitted_usd_bn": 0.332,
+      "value": 0.332
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-12-12T22:52:25.553767Z",
-    "last_success_at": "2026-12-12T22:52:25.553767Z",
-    "sample_size": 479,
+    "last_attempt_at": "2026-12-16T02:44:45.630233Z",
+    "last_success_at": "2026-12-16T02:44:45.630233Z",
+    "sample_size": 481,
     "status": "OK"
   },
-  "released_at": "2026-12-11T18:15:51Z",
+  "released_at": "2026-12-15T18:15:19Z",
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Bank of New York Markets Data API",
-    "retrieved_at": "2026-12-12T22:52:25.553767Z",
+    "retrieved_at": "2026-12-16T02:44:45.630233Z",
     "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
     "source_id": "nyfed_markets",
     "tier": "OFFICIAL",
     "url": "https://markets.newyorkfed.org/static/docs/markets-api.html"
   },
   "unit": "USD bn",
-  "updated_at": "2026-12-12T22:52:25.553767Z"
+  "updated_at": "2026-12-16T02:44:45.630233Z"
 }
