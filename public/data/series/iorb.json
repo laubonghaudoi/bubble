@@ -4,7 +4,7 @@
   "frequency": "policy_event",
   "label": "IORB",
   "metric_id": "iorb",
-  "observation_date": "2026-12-18",
+  "observation_date": "2026-12-19",
   "observations": [
     {
       "date": "2021-07-29",
@@ -7881,26 +7881,30 @@
     {
       "date": "2026-12-18",
       "value": 4.15
+    },
+    {
+      "date": "2026-12-19",
+      "value": 4.15
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-12-18T13:33:12.535780Z",
-    "last_success_at": "2026-12-18T13:33:12.535780Z",
-    "sample_size": 1969,
+    "last_attempt_at": "2026-12-19T12:54:11.870050Z",
+    "last_success_at": "2026-12-19T12:54:11.870050Z",
+    "sample_size": 1970,
     "status": "OK"
   },
   "released_at": null,
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Economic Data API, reviewed government-origin series",
-    "retrieved_at": "2026-12-18T13:33:12.535780Z",
+    "retrieved_at": "2026-12-19T12:54:11.870050Z",
     "rights_note": "This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. Only the reviewed government-origin series allowlist is eligible.",
     "source_id": "fred_government",
     "tier": "DISTRIBUTOR",
     "url": "https://fred.stlouisfed.org/docs/api/fred/"
   },
   "unit": "percent",
-  "updated_at": "2026-12-18T13:33:12.535780Z"
+  "updated_at": "2026-12-19T12:54:11.870050Z"
 }
