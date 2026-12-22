@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-12-21",
+  "expected_next_update": "2026-12-22",
   "frequency": "business_daily",
   "label": "ON RRP accepted amount",
   "metric_id": "on_rrp_accepted",
-  "observation_date": "2026-12-18",
+  "observation_date": "2026-12-21",
   "observations": [
     {
       "date": "2025-01-10",
@@ -4845,26 +4845,36 @@
       "source_total_amt_submitted": 468000000.0,
       "submitted_usd_bn": 0.468,
       "value": 0.468
+    },
+    {
+      "date": "2026-12-21",
+      "operation_count": 1,
+      "released_at": "2026-12-21T18:15:39Z",
+      "source_amount_unit": "USD",
+      "source_total_amt_accepted": 296000000.0,
+      "source_total_amt_submitted": 296000000.0,
+      "submitted_usd_bn": 0.296,
+      "value": 0.296
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-12-19T12:54:11.870050Z",
-    "last_success_at": "2026-12-19T12:54:11.870050Z",
-    "sample_size": 484,
+    "last_attempt_at": "2026-12-22T14:45:14.000417Z",
+    "last_success_at": "2026-12-22T14:45:14.000417Z",
+    "sample_size": 485,
     "status": "OK"
   },
-  "released_at": "2026-12-18T18:16:02Z",
+  "released_at": "2026-12-21T18:15:39Z",
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Bank of New York Markets Data API",
-    "retrieved_at": "2026-12-19T12:54:11.870050Z",
+    "retrieved_at": "2026-12-22T14:45:14.000417Z",
     "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
     "source_id": "nyfed_markets",
     "tier": "OFFICIAL",
     "url": "https://markets.newyorkfed.org/static/docs/markets-api.html"
   },
   "unit": "USD bn",
-  "updated_at": "2026-12-19T12:54:11.870050Z"
+  "updated_at": "2026-12-22T14:45:14.000417Z"
 }
