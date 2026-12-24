@@ -1,10 +1,10 @@
 {
   "availability": "ACTIVE_FREE",
-  "expected_next_update": "2026-12-24",
+  "expected_next_update": "2026-12-25",
   "frequency": "business_daily",
   "label": "Standing Repo Facility accepted amount",
   "metric_id": "srf_accepted",
-  "observation_date": "2026-12-23",
+  "observation_date": "2026-12-24",
   "observations": [
     {
       "accepted_amount_usd_bn": 0.001,
@@ -9026,35 +9026,70 @@
       "exercise_accepted_amount_usd_bn": 0.0,
       "exercise_operation_count": 0,
       "has_technical_exercise": false,
+      "operation_count": 2,
+      "rate_pct": 4.25,
+      "rates_pct": [
+        4.25
+      ],
+      "released_at": "2026-12-23T18:45:50Z",
+      "submitted_amount_usd_bn": 0.001,
+      "technical_exercise": false,
+      "value": 0.001
+    },
+    {
+      "accepted_amount_usd_bn": 0.0,
+      "alert_eligible_accepted_amount_usd_bn": 0.0,
+      "breakdown": {
+        "agency_debt": {
+          "accepted_amount_usd_bn": 0.0,
+          "alert_eligible_accepted_amount_usd_bn": 0.0,
+          "submitted_amount_usd_bn": 0.0
+        },
+        "agency_mbs": {
+          "accepted_amount_usd_bn": 0.0,
+          "alert_eligible_accepted_amount_usd_bn": 0.0,
+          "submitted_amount_usd_bn": 0.0
+        },
+        "treasury": {
+          "accepted_amount_usd_bn": 0.0,
+          "alert_eligible_accepted_amount_usd_bn": 0.0,
+          "submitted_amount_usd_bn": 0.0
+        }
+      },
+      "classification_complete": true,
+      "date": "2026-12-24",
+      "exercise_accepted_amount_usd_bn": 0.0,
+      "exercise_operation_count": 0,
+      "has_technical_exercise": false,
       "operation_count": 1,
       "rate_pct": 4.25,
       "rates_pct": [
         4.25
       ],
-      "released_at": "2026-12-23T13:30:29Z",
-      "submitted_amount_usd_bn": 0.001,
+      "released_at": "2026-12-24T13:30:26Z",
+      "submitted_amount_usd_bn": 0.0,
       "technical_exercise": false,
-      "value": 0.001
+      "value": 0.0
     }
   ],
   "quality": {
     "failure_reason": null,
     "freshness": "FRESH",
-    "last_attempt_at": "2026-12-23T14:34:56.231623Z",
-    "last_success_at": "2026-12-23T14:34:56.231623Z",
-    "sample_size": 258,
+    "last_attempt_at": "2026-12-24T14:35:07.328944Z",
+    "last_success_at": "2026-12-24T14:35:07.328944Z",
+    "sample_size": 259,
     "status": "OK"
   },
-  "released_at": "2026-12-23T13:30:29Z",
+  "released_at": "2026-12-24T13:30:26Z",
   "schema_version": "2.3.0",
   "source": {
     "name": "Federal Reserve Bank of New York Markets Data API",
-    "retrieved_at": "2026-12-23T14:34:56.231623Z",
+    "retrieved_at": "2026-12-24T14:35:07.328944Z",
     "rights_note": "© 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org; required reference-rate republication disclaimer is displayed with the dashboard.",
     "source_id": "nyfed_markets",
     "tier": "OFFICIAL",
     "url": "https://markets.newyorkfed.org/static/docs/markets-api.html"
   },
   "unit": "USD bn",
-  "updated_at": "2026-12-23T14:34:56.231623Z"
+  "updated_at": "2026-12-24T14:35:07.328944Z"
 }
